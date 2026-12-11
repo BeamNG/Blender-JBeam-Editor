@@ -7,7 +7,7 @@ This Blender plugin allows you to import existing JBeam parts or whole vehicles,
 
 ## Current Features
 * Import JBeam files
-* Import Full Vehicle (.pc file)
+* Import Full Vehicle (.pc file) (broken at the moment)
 * Create JBeam from scratch (on hold)
 * Move/rename/add/delete nodes
 * Add/delete beams, triangles, and quads
